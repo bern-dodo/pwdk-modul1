@@ -109,16 +109,16 @@
             <mxPoint as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="e14" edge="1" parent="1" source="female" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;curved=0;" target="ruleError" value="Tidak">
+        <mxCell id="e14" edge="1" parent="1" source="female" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;curved=1;curveGeometry=1;" target="ruleError" value="Tidak">
           <mxGeometry relative="1" x="-0.6473" as="geometry">
             <mxPoint as="offset" />
             <Array as="points">
-              <mxPoint x="905" y="1005" />
-              <mxPoint x="195" y="1005" />
+              <mxPoint x="905" y="983" />
+              <mxPoint x="195" y="983" />
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="e15" edge="1" parent="1" source="ruleError" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;" target="input" value="Perbaiki pilihan / data">
+        <mxCell id="e15" edge="1" parent="1" source="ruleError" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;curved=0;" target="input" value="Perbaiki pilihan / data">
           <mxGeometry relative="1" x="-0.0492" as="geometry">
             <Array as="points">
               <mxPoint x="44.1" y="1150.5" />
