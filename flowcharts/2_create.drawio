@@ -61,13 +61,13 @@
         <mxCell id="e2" edge="1" parent="1" source="input" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;" target="basic">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="e3" edge="1" parent="1" source="basic" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;" target="age" value="Ya">
+        <mxCell id="e3" edge="1" parent="1" source="basic" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;fontSize=17;" target="age" value="Ya">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="e4" edge="1" parent="1" source="basic" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;" target="invalid" value="Tidak">
+        <mxCell id="e4" edge="1" parent="1" source="basic" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;fontSize=17;" target="invalid" value="Tidak">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="e5" edge="1" parent="1" source="invalid" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0;entryY=0.75;entryDx=0;entryDy=0;" target="input" value="Ulangi input">
+        <mxCell id="e5" edge="1" parent="1" source="invalid" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0;entryY=0.75;entryDx=0;entryDy=0;curved=0;fontSize=17;" target="input" value="Ulangi input">
           <mxGeometry relative="1" x="0.1459" as="geometry">
             <mxPoint as="offset" />
             <Array as="points">
@@ -80,22 +80,22 @@
         <mxCell id="e6" edge="1" parent="1" source="age" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;" target="child">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="e7" edge="1" parent="1" source="child" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;curved=0;" target="under18" value="Ya">
+        <mxCell id="e7" edge="1" parent="1" source="child" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;curved=0;fontSize=17;" target="under18" value="Ya">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="e8" edge="1" parent="1" source="child" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;" target="obgyn" value="Tidak">
+        <mxCell id="e8" edge="1" parent="1" source="child" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;fontSize=17;" target="obgyn" value="Tidak">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="e9" edge="1" parent="1" source="under18" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;curved=0;" target="prn" value="Ya">
+        <mxCell id="e9" edge="1" parent="1" source="under18" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;curved=0;fontSize=17;" target="prn" value="Ya">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="e10" edge="1" parent="1" source="under18" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;" target="ruleError" value="Tidak">
+        <mxCell id="e10" edge="1" parent="1" source="under18" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;fontSize=17;" target="ruleError" value="Tidak">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="e11" edge="1" parent="1" source="obgyn" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;" target="female" value="Ya">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="e12" edge="1" parent="1" source="obgyn" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;curved=0;" target="prn" value="Tidak (Mata / Ortopedi)">
+        <mxCell id="e12" edge="1" parent="1" source="obgyn" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;curved=0;fontSize=17;" target="prn" value="Tidak (Mata / Ortopedi)">
           <mxGeometry relative="1" x="-0.0875" as="geometry">
             <mxPoint as="offset" />
             <Array as="points">
@@ -104,12 +104,12 @@
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="e13" edge="1" parent="1" source="female" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;curved=0;" target="prn" value="Ya">
+        <mxCell id="e13" edge="1" parent="1" source="female" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;curved=0;fontSize=17;" target="prn" value="Ya">
           <mxGeometry relative="1" x="-0.7526" as="geometry">
             <mxPoint as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="e14" edge="1" parent="1" source="female" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;curved=1;curveGeometry=1;" target="ruleError" value="Tidak">
+        <mxCell id="e14" edge="1" parent="1" source="female" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;curved=1;curveGeometry=1;fontSize=17;" target="ruleError" value="Tidak">
           <mxGeometry relative="1" x="-0.6473" as="geometry">
             <mxPoint as="offset" />
             <Array as="points">
@@ -118,7 +118,7 @@
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="e15" edge="1" parent="1" source="ruleError" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;curved=0;" target="input" value="Perbaiki pilihan / data">
+        <mxCell id="e15" edge="1" parent="1" source="ruleError" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;curved=0;fontSize=17;" target="input" value="Perbaiki pilihan / data">
           <mxGeometry relative="1" x="-0.0492" as="geometry">
             <Array as="points">
               <mxPoint x="44.1" y="1150.5" />
