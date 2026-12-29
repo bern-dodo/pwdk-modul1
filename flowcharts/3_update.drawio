@@ -96,8 +96,8 @@
         <mxCell id="e9" edge="1" parent="1" source="field" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;labelPlacement=auto;" target="newvalue" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="e10" edge="1" parent="1" source="newvalue" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;labelPlacement=auto;exitX=0.122;exitY=0.499;exitDx=0;exitDy=0;exitPerimeter=0;" target="child" value="">
-          <mxGeometry relative="1" x="0.0612" as="geometry" />
+        <mxCell id="e10" edge="1" parent="1" source="newvalue" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;labelPlacement=auto;exitX=0;exitY=0.5;exitDx=0;exitDy=0;" target="child" value="">
+          <mxGeometry relative="1" x="-0.0016" as="geometry" />
         </mxCell>
         <mxCell id="e11" edge="1" parent="1" source="child" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;labelPlacement=auto;" target="childwarn" value="Ya">
           <mxGeometry relative="1" as="geometry" />
