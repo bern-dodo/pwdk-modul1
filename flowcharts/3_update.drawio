@@ -1,38 +1,132 @@
-<mxGraphModel adaptiveColors="auto"><root>
-<mxCell id="0"/><mxCell id="1" parent="0"/>
-<mxCell id="title" value="DODO HOSPITAL — 3. UPDATE" style="text;html=1;fontSize=20;fontStyle=1;align=center;verticalAlign=middle;" vertex="1" parent="1"><mxGeometry x="390" y="20" width="440" height="40" as="geometry"/></mxCell>
-<mxCell id="start" value="START&#xa;Main Menu: pilih 3 (Update)" style="ellipse;whiteSpace=wrap;html=1;fillColor=#D5F5E3;strokeColor=#2E8B57;fontSize=14;" vertex="1" parent="1"><mxGeometry x="490" y="80" width="220" height="60" as="geometry"/></mxCell>
-<mxCell id="inputPRN" value="Input PRN pasien&#xa;yang akan diubah" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fillColor=#E1D5E7;strokeColor=#9673A6;fontSize=14;" vertex="1" parent="1"><mxGeometry x="500" y="180" width="200" height="70" as="geometry"/></mxCell>
-<mxCell id="find" value="Cari pasien berdasarkan PRN&#xa;di patients.json" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;fontSize=14;" vertex="1" parent="1"><mxGeometry x="490" y="290" width="220" height="70" as="geometry"/></mxCell>
-<mxCell id="found" value="Pasien ditemukan?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;fontSize=14;" vertex="1" parent="1"><mxGeometry x="520" y="400" width="160" height="90" as="geometry"/></mxCell>
-<mxCell id="notfound" value="Pesan: PRN tidak ditemukan" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8CECC;strokeColor=#B85450;fontSize=14;" vertex="1" parent="1"><mxGeometry x="820" y="410" width="220" height="65" as="geometry"/></mxCell>
-<mxCell id="show" value="Tampilkan data pasien&#xa;saat ini dalam tabel" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F5F5F5;strokeColor=#666666;fontSize=14;" vertex="1" parent="1"><mxGeometry x="490" y="540" width="220" height="70" as="geometry"/></mxCell>
-<mxCell id="select" value="Pilih field yang akan diubah&#xa;Nama, DOB, Jenis Kelamin, Alamat,&#xa;Tanggal Kunjungan, atau Poliklinik&#xa;(PRN tidak dapat diubah)" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fillColor=#E1D5E7;strokeColor=#9673A6;fontSize=13;" vertex="1" parent="1"><mxGeometry x="440" y="650" width="320" height="110" as="geometry"/></mxCell>
-<mxCell id="newvalue" value="Input nilai data yang baru" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fillColor=#E1D5E7;strokeColor=#9673A6;fontSize=14;" vertex="1" parent="1"><mxGeometry x="500" y="800" width="200" height="65" as="geometry"/></mxCell>
-<mxCell id="validate" value="Validasi data setelah perubahan&#xa;Jika Poliklinik Anak: umur &lt; 18 tahun&#xa;Jika Kandungan / Obgyn: Perempuan&#xa;Nama + DOB boleh sama dengan pasien lain" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;fontSize=13;" vertex="1" parent="1"><mxGeometry x="470" y="900" width="260" height="140" as="geometry"/></mxCell>
-<mxCell id="invalid" value="Pesan validasi&#xa;Tidak memenuhi syarat&#xa;Perbaiki data" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8CECC;strokeColor=#B85450;fontSize=14;" vertex="1" parent="1"><mxGeometry x="100" y="930" width="220" height="80" as="geometry"/></mxCell>
-<mxCell id="confirm" value="Konfirmasi perubahan&#xa;Simpan data?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;fontSize=14;" vertex="1" parent="1"><mxGeometry x="520" y="1090" width="160" height="90" as="geometry"/></mxCell>
-<mxCell id="save" value="Update record pasien yang sama&#xa;di patients.json&#xa;PRN lama tetap dipertahankan" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;fontSize=14;" vertex="1" parent="1"><mxGeometry x="470" y="1220" width="260" height="85" as="geometry"/></mxCell>
-<mxCell id="success" value="Berhasil diperbarui&#xa;Tampilkan data terbaru dalam tabel" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D5F5E3;strokeColor=#2E8B57;fontSize=14;" vertex="1" parent="1"><mxGeometry x="470" y="1340" width="260" height="75" as="geometry"/></mxCell>
-<mxCell id="cancel" value="Batalkan perubahan&#xa;Data tetap seperti semula" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F5F5F5;strokeColor=#666666;fontSize=14;" vertex="1" parent="1"><mxGeometry x="820" y="1100" width="220" height="70" as="geometry"/></mxCell>
-<mxCell id="return" value="Kembali ke Main Menu&#xa;(Pilihan 0)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;fontSize=14;" vertex="1" parent="1"><mxGeometry x="490" y="1460" width="220" height="65" as="geometry"/></mxCell>
-<mxCell id="end" value="END" style="ellipse;whiteSpace=wrap;html=1;fillColor=#D5F5E3;strokeColor=#2E8B57;fontSize=14;" vertex="1" parent="1"><mxGeometry x="550" y="1570" width="100" height="50" as="geometry"/></mxCell>
-<mxCell id="e1" edge="1" parent="1" source="start" target="inputPRN" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;"><mxGeometry relative="1" as="geometry"/></mxCell>
-<mxCell id="e2" edge="1" parent="1" source="inputPRN" target="find" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;"><mxGeometry relative="1" as="geometry"/></mxCell>
-<mxCell id="e3" edge="1" parent="1" source="find" target="found" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;"><mxGeometry relative="1" as="geometry"/></mxCell>
-<mxCell id="e4" edge="1" parent="1" source="found" target="show" value="Ya" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;"><mxGeometry relative="1" as="geometry"/></mxCell>
-<mxCell id="e5" edge="1" parent="1" source="found" target="notfound" value="Tidak" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;"><mxGeometry relative="1" as="geometry"/></mxCell>
-<mxCell id="e6" edge="1" parent="1" source="notfound" target="return" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;"><mxGeometry relative="1" as="geometry"/></mxCell>
-<mxCell id="e7" edge="1" parent="1" source="show" target="select" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;"><mxGeometry relative="1" as="geometry"/></mxCell>
-<mxCell id="e8" edge="1" parent="1" source="select" target="newvalue" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;"><mxGeometry relative="1" as="geometry"/></mxCell>
-<mxCell id="e9" edge="1" parent="1" source="newvalue" target="validate" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;"><mxGeometry relative="1" as="geometry"/></mxCell>
-<mxCell id="e10" edge="1" parent="1" source="validate" target="confirm" value="Valid" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;"><mxGeometry relative="1" as="geometry"/></mxCell>
-<mxCell id="e11" edge="1" parent="1" source="validate" target="invalid" value="Tidak valid" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;"><mxGeometry relative="1" as="geometry"/></mxCell>
-<mxCell id="e12" edge="1" parent="1" source="invalid" target="select" value="Perbaiki input" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;"><mxGeometry relative="1" as="geometry"/></mxCell>
-<mxCell id="e13" edge="1" parent="1" source="confirm" target="save" value="Ya" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;"><mxGeometry relative="1" as="geometry"/></mxCell>
-<mxCell id="e14" edge="1" parent="1" source="confirm" target="cancel" value="Tidak" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;"><mxGeometry relative="1" as="geometry"/></mxCell>
-<mxCell id="e15" edge="1" parent="1" source="cancel" target="return" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;"><mxGeometry relative="1" as="geometry"/></mxCell>
-<mxCell id="e16" edge="1" parent="1" source="save" target="success" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;"><mxGeometry relative="1" as="geometry"/></mxCell>
-<mxCell id="e17" edge="1" parent="1" source="success" target="return" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;"><mxGeometry relative="1" as="geometry"/></mxCell>
-<mxCell id="e18" edge="1" parent="1" source="return" target="end" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;"><mxGeometry relative="1" as="geometry"/></mxCell>
-</root></mxGraphModel>
+<mxfile host="app.diagrams.net">
+  <diagram id="F25h1m2wtENZi5yVhKPN" name="Page-1">
+    <mxGraphModel dx="1297" dy="1017" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0" adaptiveColors="auto">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;fontSize=20;fontStyle=1;align=center;verticalAlign=middle;" value="DODO HOSPITAL — 3. UPDATE" vertex="1">
+          <mxGeometry height="40" width="440" x="390" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="start" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#D5F5E3;strokeColor=#2E8B57;fontSize=14;" value="START&#xa;Main Menu: pilih 3 (Update)" vertex="1">
+          <mxGeometry height="60" width="220" x="490" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="inputPRN" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fillColor=#E1D5E7;strokeColor=#9673A6;fontSize=14;" value="Input PRN pasien&#xa;yang akan diubah" vertex="1">
+          <mxGeometry height="70" width="200" x="500" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="find" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;fontSize=14;" value="Cari pasien berdasarkan PRN&#xa;di patients.json" vertex="1">
+          <mxGeometry height="70" width="220" x="490" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="found" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;fontSize=14;" value="Pasien ditemukan?" vertex="1">
+          <mxGeometry height="90" width="160" x="520" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="notfound" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8CECC;strokeColor=#B85450;fontSize=14;" value="Pesan: PRN tidak ditemukan" vertex="1">
+          <mxGeometry height="65" width="220" x="820" y="410" as="geometry" />
+        </mxCell>
+        <mxCell id="show" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F5F5F5;strokeColor=#666666;fontSize=14;" value="Tampilkan data pasien&#xa;saat ini dalam tabel" vertex="1">
+          <mxGeometry height="70" width="220" x="490" y="540" as="geometry" />
+        </mxCell>
+        <mxCell id="select" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fillColor=#E1D5E7;strokeColor=#9673A6;fontSize=13;" value="Pilih field yang akan diubah&#xa;Nama, DOB, Jenis Kelamin, Alamat,&#xa;Tanggal Kunjungan, atau Poliklinik&#xa;(PRN tidak dapat diubah)" vertex="1">
+          <mxGeometry height="110" width="320" x="440" y="650" as="geometry" />
+        </mxCell>
+        <mxCell id="newvalue" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fillColor=#E1D5E7;strokeColor=#9673A6;fontSize=14;" value="Input nilai data yang baru" vertex="1">
+          <mxGeometry height="65" width="200" x="500" y="800" as="geometry" />
+        </mxCell>
+        <mxCell id="validate" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;fontSize=13;" value="Validasi data setelah perubahan&#xa;Jika Poliklinik Anak: umur &lt; 18 tahun&#xa;Jika Kandungan / Obgyn: Perempuan&#xa;Nama + DOB boleh sama dengan pasien lain" vertex="1">
+          <mxGeometry height="140" width="260" x="470" y="900" as="geometry" />
+        </mxCell>
+        <mxCell id="invalid" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8CECC;strokeColor=#B85450;fontSize=14;" value="Pesan validasi&#xa;Tidak memenuhi syarat&#xa;Perbaiki data" vertex="1">
+          <mxGeometry height="80" width="220" x="100" y="930" as="geometry" />
+        </mxCell>
+        <mxCell id="confirm" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;fontSize=14;" value="Konfirmasi perubahan&#xa;Simpan data?" vertex="1">
+          <mxGeometry height="90" width="160" x="520" y="1090" as="geometry" />
+        </mxCell>
+        <mxCell id="save" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;fontSize=14;" value="Update record pasien yang sama&#xa;di patients.json&#xa;PRN lama tetap dipertahankan" vertex="1">
+          <mxGeometry height="85" width="260" x="470" y="1220" as="geometry" />
+        </mxCell>
+        <mxCell id="success" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D5F5E3;strokeColor=#2E8B57;fontSize=14;" value="Berhasil diperbarui&#xa;Tampilkan data terbaru dalam tabel" vertex="1">
+          <mxGeometry height="75" width="260" x="470" y="1340" as="geometry" />
+        </mxCell>
+        <mxCell id="cancel" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F5F5F5;strokeColor=#666666;fontSize=14;" value="Batalkan perubahan&#xa;Data tetap seperti semula" vertex="1">
+          <mxGeometry height="70" width="220" x="820" y="1100" as="geometry" />
+        </mxCell>
+        <mxCell id="return" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;fontSize=14;" value="Kembali ke Main Menu&#xa;(Pilihan 0)" vertex="1">
+          <mxGeometry height="65" width="220" x="490" y="1460" as="geometry" />
+        </mxCell>
+        <mxCell id="end" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#D5F5E3;strokeColor=#2E8B57;fontSize=14;" value="END" vertex="1">
+          <mxGeometry height="50" width="100" x="550" y="1570" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" edge="1" parent="1" source="start" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;" target="inputPRN">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" edge="1" parent="1" source="inputPRN" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;" target="find">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" edge="1" parent="1" source="find" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;" target="found">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" edge="1" parent="1" source="found" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;" target="show" value="Ya">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e5" edge="1" parent="1" source="found" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;" target="notfound" value="Tidak">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e6" edge="1" parent="1" source="notfound" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;curved=0;" target="return">
+          <mxGeometry relative="1" x="0.0833" as="geometry">
+            <Array as="points">
+              <mxPoint x="1130" y="442.5" />
+              <mxPoint x="1130" y="1492.5" />
+            </Array>
+            <mxPoint x="960" y="490.0000000000001" as="sourcePoint" />
+            <mxPoint x="630" y="1475" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e7" edge="1" parent="1" source="show" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;" target="select">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e8" edge="1" parent="1" source="select" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;" target="newvalue">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e9" edge="1" parent="1" source="newvalue" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;" target="validate">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e10" edge="1" parent="1" source="validate" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;" target="confirm" value="Valid">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e11" edge="1" parent="1" source="validate" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;" target="invalid" value="Tidak valid">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e12" edge="1" parent="1" source="invalid" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;curved=0;" target="select" value="Perbaiki input">
+          <mxGeometry relative="1" x="-0.4661" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="210" y="705" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e13" edge="1" parent="1" source="confirm" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;" target="save" value="Ya">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e14" edge="1" parent="1" source="confirm" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;" target="cancel" value="Tidak">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e15" edge="1" parent="1" source="cancel" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;" target="return">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="930" y="1430" />
+              <mxPoint x="600" y="1430" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e16" edge="1" parent="1" source="save" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;" target="success">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e17" edge="1" parent="1" source="success" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;" target="return">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e18" edge="1" parent="1" source="return" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;" target="end">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
