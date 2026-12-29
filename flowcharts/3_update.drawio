@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net">
   <diagram name="Page-1" id="0">
-    <mxGraphModel dx="8079" dy="6503" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0" adaptiveColors="auto">
+    <mxGraphModel dx="7815" dy="6296" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0" adaptiveColors="auto">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -154,11 +154,11 @@
             <Array as="points" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="n5Ok0e_wu1U2PRCNo5-g-29" edge="1" parent="1" source="n5Ok0e_wu1U2PRCNo5-g-8" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;labelBackgroundColor=default;defaultLabelBackgroundColor=page;libavoidRouting=1;orthogonalLoop=1;jettySize=auto;curved=0;" target="n5Ok0e_wu1U2PRCNo5-g-19">
+        <mxCell id="n5Ok0e_wu1U2PRCNo5-g-29" edge="1" parent="1" source="n5Ok0e_wu1U2PRCNo5-g-8" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;labelBackgroundColor=default;defaultLabelBackgroundColor=page;orthogonalLoop=1;jettySize=auto;curved=0;" target="n5Ok0e_wu1U2PRCNo5-g-19">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
-              <mxPoint x="1000" y="1848" />
-              <mxPoint x="1000" y="3053" />
+              <mxPoint x="1290" y="1847.5" />
+              <mxPoint x="1290" y="3053" />
             </Array>
           </mxGeometry>
         </mxCell>
@@ -192,7 +192,7 @@
             <Array as="points" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="n5Ok0e_wu1U2PRCNo5-g-36" edge="1" parent="1" source="n5Ok0e_wu1U2PRCNo5-g-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;labelBackgroundColor=default;defaultLabelBackgroundColor=page;labelPlacement=auto;libavoidRouting=1;orthogonalLoop=1;jettySize=auto;" target="n5Ok0e_wu1U2PRCNo5-g-11" value="Perbaiki data">
+        <mxCell id="n5Ok0e_wu1U2PRCNo5-g-36" edge="1" parent="1" source="n5Ok0e_wu1U2PRCNo5-g-14" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;labelBackgroundColor=default;defaultLabelBackgroundColor=page;labelPlacement=auto;libavoidRouting=1;orthogonalLoop=1;jettySize=auto;curved=0;" target="n5Ok0e_wu1U2PRCNo5-g-11" value="Perbaiki data">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
               <mxPoint x="355" y="2250" />
