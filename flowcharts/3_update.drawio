@@ -109,7 +109,7 @@
         <mxCell id="e14" edge="1" parent="1" source="confirm" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;" target="cancel" value="Tidak">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="e15" edge="1" parent="1" source="cancel" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;" target="return">
+        <mxCell id="e15" edge="1" parent="1" source="cancel" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;curved=0;" target="return">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
               <mxPoint x="930" y="1430" />
