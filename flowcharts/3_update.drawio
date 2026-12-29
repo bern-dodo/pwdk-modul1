@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net">
   <diagram name="Page-1" id="0">
-    <mxGraphModel dx="1583" dy="1241" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0" adaptiveColors="auto">
+    <mxGraphModel dx="1506" dy="1181" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0" adaptiveColors="auto">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -25,7 +25,7 @@
         <mxCell id="show" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=14;" value="Tampilkan hasil dalam tabel&#xa;Nama + DOB ganda: tampilkan semua" vertex="1">
           <mxGeometry height="75" width="400" x="450" y="520" as="geometry" />
         </mxCell>
-        <mxCell id="choose" parent="1" style="shape=parallelogram;whiteSpace=wrap;html=1;fontSize=14;" value="Pilih pasien berdasarkan PRN unik" vertex="1">
+        <mxCell id="choose" parent="1" style="shape=parallelogram;whiteSpace=wrap;html=1;fontSize=14;" value="User pilih pasien berdasarkan PRN unik" vertex="1">
           <mxGeometry height="65" width="280" x="510" y="630" as="geometry" />
         </mxCell>
         <mxCell id="field" parent="1" style="shape=parallelogram;whiteSpace=wrap;html=1;fontSize=13;" value="Pilih field yang diubah&#xa;Nama, DOB, Gender, Alamat, Kunjungan, Poliklinik&#xa;PRN tidak dapat diubah" vertex="1">
